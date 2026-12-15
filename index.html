@@ -40,7 +40,8 @@ section.s h2{font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:2rem;text-align:ce
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem;max-width:56rem;margin:0 auto}
 .card{background:var(--ice);border:4px solid var(--ink);border-radius:1rem;box-shadow:0 6px 0 var(--ink);padding:1.5rem 1.25rem;text-align:center}
 .card:nth-child(even){background:var(--yellow)}
-.card .ic{font-size:2.2rem;line-height:1;margin-bottom:.6rem}
+.card .ic{width:4rem;height:4rem;margin:0 auto .8rem;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+.card .ic svg{width:2.8rem;height:2.8rem;fill:none;stroke:var(--yellow);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
 .card h3{font-size:1.2rem;margin-bottom:.4rem}
 .lede{text-align:center;max-width:34rem;margin:-1rem auto 2rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(8.5rem,1fr));gap:1rem}
@@ -86,12 +87,12 @@ footer{padding:2rem 0;text-align:center;font-size:.9rem}
   <div class="wrap">
     <h2>Made for everyone in the stands</h2>
     <div class="cards">
-      <div class="card"><div class="ic" aria-hidden="true">🏅</div><h3>Players and coaches</h3>Player of the game, award nights, and end-of-season thank-yous.</div>
-      <div class="card"><div class="ic" aria-hidden="true">🎁</div><h3>Parents and grandparents</h3>A gift for the biggest fans on the sideline.</div>
-      <div class="card"><div class="ic" aria-hidden="true">📣</div><h3>Friends and fans</h3>Team spirit to wear and pass around in the stands.</div>
-      <div class="card"><div class="ic" aria-hidden="true">🔢</div><h3>Name or number</h3>Your team name or number on the medallion.</div>
-      <div class="card"><div class="ic" aria-hidden="true">🎨</div><h3>Colors and logo</h3>Matched to your team's colors and logo.</div>
-      <div class="card"><div class="ic" aria-hidden="true">⚽</div><h3>Any sport</h3>Soccer, hockey, baseball, basketball, and more.</div>
+      <div class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><path d="M15 6l9 16M33 6l-9 16"/><circle cx="24" cy="31" r="11"/><circle cx="24" cy="31" r="4.5"/></svg></div><h3>Players and coaches</h3>Player of the game, award nights, and end-of-season thank-yous.</div>
+      <div class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><rect x="9" y="21" width="30" height="19" rx="2"/><rect x="7" y="15" width="34" height="6" rx="2"/><path d="M24 15v25"/><path d="M24 15c-3-8-12-8-10-3 1.5 3 10 3 10 3zM24 15c3-8 12-8 10-3-1.5 3-10 3-10 3z"/></svg></div><h3>Parents and grandparents</h3>A gift for the biggest fans on the sideline.</div>
+      <div class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><path d="M7 19h7l18-9v28l-18-9H7z"/><path d="M14 29l2 9h5l-2-8"/><path d="M37 18q4 6 0 12M41 13q7 11 0 22"/></svg></div><h3>Friends and fans</h3>Team spirit to wear and pass around in the stands.</div>
+      <div class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><path d="M19 9l-4 30M33 9l-4 30M8 19h32M7 29h32"/></svg></div><h3>Name or number</h3>Your team name or number on the medallion.</div>
+      <div class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><path d="M24 6l14 5v13c0 9-6 15-14 19-8-4-14-10-14-19V11z"/><path d="M24 15l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg></div><h3>Colors and logo</h3>Matched to your team's colors and logo.</div>
+      <div class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><circle cx="24" cy="24" r="16"/><path d="M8 24h32M24 8v32M13.5 11.5q8 12.500 0 25M34.500 11.500q-8 12.500 0 25"/></svg></div><h3>Any sport</h3>Soccer, hockey, baseball, basketball, and more.</div>
     </div>
   </div>
 </section>

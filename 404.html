@@ -2,28 +2,8 @@
 <html>
 <head>
   <meta charset="utf-8">
-  <title>Redirecting…</title>
-  <script>
-    // ===== QR REDIRECTS: edit this list =====
-    // Code (after /go/)  ->  destination URL
-    // Codes are not case-sensitive: INTER5050, inter5050 and Inter5050 all work.
-    var LINKS = {
-      "INTER5050": "https://go.raffle-rocket.com/interU18blv",
-    };
-    // ========================================
-
-    (function () {
-      var match = location.pathname.match(/^\/go\/([^\/]+)\/?$/i);
-      if (!match) return;
-      var code = decodeURIComponent(match[1]).toUpperCase();
-      for (var key in LINKS) {
-        if (key.toUpperCase() === code) {
-          location.replace(LINKS[key]);
-          return;
-        }
-      }
-    })();
-  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found · hype-chains.com</title>
 </head>
 <body style="font-family: system-ui, sans-serif; text-align: center; padding: 3rem 1rem; margin: 0; background: #fff; color: #111;">
   <a href="/"><img src="/hype-chains-logo.png" alt="hype-chains.com" style="width: 260px; max-width: 70vw; height: auto;"></a>
